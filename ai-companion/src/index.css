@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  --companion-primary: #6366f1;
+  --companion-secondary: #8b5cf6;
+  --companion-accent: #f472b6;
+  --companion-bg: #0f172a;
+  --companion-surface: #1e293b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(135deg, var(--companion-bg) 0%, #1a1a2e 50%, #16213e 100%);
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  overflow: hidden;
+}
